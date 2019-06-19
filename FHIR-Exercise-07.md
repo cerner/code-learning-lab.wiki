@@ -1,4 +1,4 @@
-# Exercise 7
+# Exercise 07
 
 What is the name of the patient with MRN 10000363?
 
