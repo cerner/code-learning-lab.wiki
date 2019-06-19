@@ -1,4 +1,4 @@
-# Exercise 1
+# Exercise 01
 
 Identify the FMM (maturity model) of the Following resources for DSTU 2:
 
