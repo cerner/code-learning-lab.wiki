@@ -1,3 +1,3 @@
-# Exercise 4
+# Exercise 04
 
 Find out the middle name for Patient Fred Smart.
