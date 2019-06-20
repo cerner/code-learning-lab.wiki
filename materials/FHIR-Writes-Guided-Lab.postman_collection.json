@@ -513,12 +513,12 @@
 							},
 							{
 								"key": "If-Match",
-								"value": "W/\"0\""
+								"value": "{{appointmentVersionId}}"
 							}
 						],
 						"body": {
 							"mode": "raw",
-							"raw": "{\n    \"resourceType\": \"Appointment\",\n    \"id\": \"4777746\",\n    \"meta\": {\n        \"versionId\": \"0\",\n        \"lastUpdated\": \"2019-06-13T19:23:36.000Z\"\n    },\n    \"text\": {\n        \"status\": \"generated\",\n        \"div\": \"<div><p><b>Appointment</b></p><p><b>Description</b>: Same Day</p><p><b>Type</b>: Same Day</p><p><b>Start</b>: May  1, 2019  1:00 P.M. UTC</p><p><b>End</b>: May  1, 2019  2:00 P.M. UTC</p><p><b>Duration</b>: 60 Minutes</p><p><b>Status</b>: Booked</p><p><b>Location</b>: Baseline East</p><p><b>Participants</b>:</p><p><b>Patient</b>: CLLTutorial, Example1a</p><br /><p><b>Practitioner</b>: Gilmore, Shaun</p><p><b>Primary</b>: Yes</p></div>\"\n    },\n    \"status\": \"cancelled\",\n    \"type\": {\n        \"coding\": [\n            {\n                \"system\": \"http://snomed.info/sct\",\n                \"code\": \"394581000\",\n                \"display\": \"Community medicine\",\n                \"userSelected\": false\n            },\n            {\n                \"system\": \"https://fhir.cerner.com/0b8a0111-e8e6-4c26-a91c-5069cbc6b1ca/codeSet/14249\",\n                \"code\": \"21265426\",\n                \"display\": \"Same Day\",\n                \"userSelected\": true\n            }\n        ],\n        \"text\": \"Same Day\"\n    },\n    \"description\": \"Same Day\",\n    \"start\": \"2019-05-01T13:00:00.000Z\",\n    \"end\": \"2019-05-01T14:00:00.000Z\",\n    \"minutesDuration\": 60,\n    \"participant\": [\n        {\n            \"type\": [\n                {\n                    \"coding\": [\n                        {\n                            \"extension\": [\n                                {\n                                    \"url\": \"http://hl7.org/fhir/StructureDefinition/data-absent-reason\",\n                                    \"valueCode\": \"unknown\"\n                                }\n                            ]\n                        }\n                    ],\n                    \"text\": \"Patient\"\n                }\n            ],\n            \"actor\": {\n                \"reference\": \"Patient/6042007\",\n                \"display\": \"CLLTutorial, Example1a\"\n            },\n            \"required\": \"required\",\n            \"status\": \"accepted\"\n        },\n        {\n            \"type\": [\n                {\n                    \"coding\": [\n                        {\n                            \"extension\": [\n                                {\n                                    \"url\": \"http://hl7.org/fhir/StructureDefinition/data-absent-reason\",\n                                    \"valueCode\": \"unknown\"\n                                }\n                            ]\n                        }\n                    ],\n                    \"text\": \"Resource\"\n                },\n                {\n                    \"coding\": [\n                        {\n                            \"system\": \"http://hl7.org/fhir/v3/ParticipationType\",\n                            \"code\": \"PPRF\",\n                            \"display\": \"primary performer\",\n                            \"userSelected\": false\n                        }\n                    ]\n                }\n            ],\n            \"actor\": {\n                \"reference\": \"Practitioner/4980007\",\n                \"display\": \"Gilmore, Shaun\"\n            },\n            \"required\": \"required\",\n            \"status\": \"accepted\"\n        },\n        {\n            \"actor\": {\n                \"reference\": \"Location/4048128\",\n                \"display\": \"Baseline East\"\n            },\n            \"required\": \"required\",\n            \"status\": \"accepted\"\n        }\n    ]\n}"
+							"raw": "{\n    \"resourceType\": \"Appointment\",\n    ...\n}"
 						},
 						"url": {
 							"raw": "https://fhir-ehr.sandboxcerner.com/dstu2/0b8a0111-e8e6-4c26-a91c-5069cbc6b1ca/Appointment/{{appointmentId}}",
@@ -673,79 +673,85 @@
 	],
 	"variable": [
 		{
-			"id": "489cb4f1-ee0b-4bd0-93b7-147575693b3c",
+			"id": "a997ea05-e001-4c6b-baa2-06afe7d9a4f7",
 			"key": "token",
 			"value": "Bearer <token>",
 			"type": "string"
 		},
 		{
-			"id": "9a691f47-d4c2-47ee-84b3-668453bb2662",
+			"id": "aaa26130-c31c-4408-bc11-5f9d06968e60",
 			"key": "patientFirstName",
 			"value": "",
 			"type": "string"
 		},
 		{
-			"id": "835d955e-bf45-4526-b28f-4a2785fc6f8d",
+			"id": "7e6498ee-6189-46f0-b91d-027eb58ffc28",
 			"key": "patientId",
 			"value": "",
 			"type": "string"
 		},
 		{
-			"id": "3110461f-4a19-4dd5-87c9-c4732247bc56",
+			"id": "84ab8550-2e53-4491-aafc-ec3c58f64a43",
 			"key": "patientVersion",
 			"value": "",
 			"type": "string"
 		},
 		{
-			"id": "3c3c8835-17bc-41dc-be16-55de3d5faa6b",
+			"id": "32dbb705-d5c8-4326-b687-d022f623867a",
 			"key": "patientAddressId",
 			"value": "",
 			"type": "string"
 		},
 		{
-			"id": "86a866a3-3384-4ffa-9b84-081fd1642136",
+			"id": "c1de25dd-94f2-496f-9943-ff6639a93036",
 			"key": "newPatientMRN",
 			"value": "",
 			"type": "string"
 		},
 		{
-			"id": "082ba1ef-0cb9-46d9-a199-201c78e2f481",
+			"id": "04306a4f-8959-47a0-969d-0330179df14a",
 			"key": "encounterId",
 			"value": "",
 			"type": "string"
 		},
 		{
-			"id": "7e79852a-ff31-478e-8c90-798b511505d0",
+			"id": "1e1a3144-f2c8-40c4-a817-1be2c566f4a3",
 			"key": "allergyId",
 			"value": "",
 			"type": "string"
 		},
 		{
-			"id": "1079415f-e874-4efa-be96-fc94d127904c",
-			"key": "slotId",
-			"value": "",
-			"type": "string"
-		},
-		{
-			"id": "db4609aa-48fd-4a2a-8f03-5f451198a3e7",
+			"id": "3b70093a-8dc1-451b-aa78-7f6d598e2b49",
 			"key": "appointmentDate",
 			"value": "",
 			"type": "string"
 		},
 		{
-			"id": "7bcfa7f5-f7fb-47c1-8187-e7cba3fc2e39",
+			"id": "070e6b54-7b5a-4e15-aabc-79cc78f2c611",
+			"key": "slotId",
+			"value": "",
+			"type": "string"
+		},
+		{
+			"id": "cc4c1cc0-4ec0-42cb-abd5-54cb02adcdd3",
 			"key": "appointmentId",
 			"value": "",
 			"type": "string"
 		},
 		{
-			"id": "bd133e10-ea12-475f-afac-dd97354d71ee",
+			"id": "18fb64ff-b92a-4bed-b138-dd242ae5155a",
+			"key": "appointmentVersionId",
+			"value": "",
+			"type": "string"
+		},
+		{
+			"id": "9d64f184-3baa-45e3-b1f2-fecd7a1eb5a2",
 			"key": "documentId",
 			"value": "",
 			"type": "string"
 		},
 		{
-			"id": "a0b367f2-61e9-443f-a31a-3746ebcb7b39",
+			"id": "f3e58e09-2540-4baa-8a98-cb3a75106531",
 			"key": "binaryId",
 			"value": "",
 			"type": "string"
