@@ -2,12 +2,12 @@
 
 Please refer to the [FHIR Materials](FHIR-Materials) page for setup and other lab context.
 
-Slides: https://github.com/cerner/ignite-learning-lab/blob/master/FHIR/Writing%20Data%20in%20FHIR.pdf
+Slides: https://github.com/cerner/code-learning-lab/blob/master/FHIR/Writing%20Data%20in%20FHIR.pdf
 
 ## Prerequisites
 
 1. Complete the [FHIR Core Concepts](FHIR-Core-Concepts) labs
-2. Complete the [Authorization](https://github.com/cerner/ignite-learning-lab/wiki/Authorization-Materials) labs 
+2. Complete the [Authorization](https://github.com/cerner/code-learning-lab/wiki/Authorization-Materials) labs 
     * Labs 1-4 **minimum**
 
 ## Sandbox Server
