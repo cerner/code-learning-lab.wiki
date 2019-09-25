@@ -2,9 +2,9 @@
 
 Please refer to the [FHIR Materials](FHIR-Materials) page for setup and other lab context.
 
-Slides directory: https://github.com/cerner/ignite-learning-lab/blob/master/FHIR/
+Slides directory: https://github.com/cerner/code-learning-lab/blob/master/FHIR/
 
-Most recent slide deck (this link will periodically change as new instances of the class are run): https://github.com/cerner/ignite-learning-lab/blob/master/FHIR/19_CernerCodeLearningLab_FHIR-Core-Concepts-and-Best-Practices.pdf
+Most recent slide deck (this link will periodically change as new instances of the class are run): https://github.com/cerner/code-learning-lab/blob/master/FHIR/19_CernerCodeLearningLab_FHIR-Core-Concepts-and-Best-Practices.pdf
 
 ## Sandbox Server
 
