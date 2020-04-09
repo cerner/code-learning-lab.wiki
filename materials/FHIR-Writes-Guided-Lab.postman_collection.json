@@ -226,7 +226,7 @@
 						],
 						"body": {
 							"mode": "raw",
-							"raw": "{\n\t\"resourceType\": \"Encounter\",\n\t\"status\": \"in-progress\",\n\t\"type\": [\n\t\t{\n\t\t\t\"coding\": [\n\t\t\t\t{\n\t\t\t\t\t\"system\": \"http://terminology.hl7.org/CodeSystem/v2-0004\",\n        \t\t\t\"code\": \"O\"\n    \t\t\t}\n\t\t\t]\n\t\t}\n\t],\n\t\"subject\": {\n\t\t\"reference\": \"Patient/{{patientId}}\"\n\t},\n    \"location\": [\n    {\n      \"location\": {\n        \"reference\": \"Location/4048128\"\n      }\n    }\n  ]\n}"
+							"raw": "{\n\t\"resourceType\": \"Encounter\",\n\t\"status\": \"in-progress\",\n\t\"type\": [\n\t\t{\n\t\t\t\"coding\": [\n\t\t\t\t{\n\t\t\t\t\t\"system\": \"http://terminology.hl7.org/CodeSystem/v2-0004\",\n\t\t\t\t\t\"code\": \"O\"\n\t\t\t\t}\n\t\t\t]\n\t\t}\n\t],\n\t\"subject\": {\n\t\t\"reference\": \"Patient/{{patientId}}\"\n\t},\n\t\"location\": [\n\t\t{\n\t\t\t\"location\": {\n\t\t\t\t\"reference\": \"Location/4048128\"\n\t\t\t}\n\t\t}\n\t],\n\t\"serviceProvider\": {\n\t\t\"reference\": \"Organization/619848\"\n\t}\n}"
 						},
 						"url": {
 							"raw": "https://fhir-ehr.sandboxcerner.com/r4/0b8a0111-e8e6-4c26-a91c-5069cbc6b1ca/Encounter",
