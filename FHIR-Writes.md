@@ -2,7 +2,7 @@
 
 Please refer to the [FHIR Materials](FHIR-Materials) page for setup and other lab context.
 
-Slides: https://github.com/cerner/code-learning-lab/blob/master/FHIR/Writing%20Data%20in%20FHIR.pdf
+Slides: https://github.com/cerner/code-learning-lab/blob/main/FHIR/Writing_Data_in_FHIR.pdf
 
 ## Prerequisites
 
