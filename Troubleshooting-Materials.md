@@ -12,11 +12,11 @@ If you do not already have a favorite rest client, we recommend Postman: <https:
 ## Useful Links
 Code: <https://code.cerner.com/> (EHR API)
 
-FHIR Documentation: <http://fhir.cerner.com/>
+FHIR Documentation: <https://fhir.cerner.com/>
 
-HL7 DSTU 2 Rest Documentation: <http://hl7.org/fhir/dstu2/http.html>
+HL7 R4 Rest Documentation: <https://hl7.org/fhir/r4/http.html>
 
-HL7 OperationOutcomes: <http://hl7.org/fhir/dstu2/operationoutcome.html>
+HL7 OperationOutcomes: <https://hl7.org/fhir/r4/operationoutcome.html>
 
 HTTP Spec Response Statuses: <https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html>
 
