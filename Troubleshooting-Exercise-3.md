@@ -4,6 +4,6 @@ What's wrong?
 
 **Method**: GET
 
-**URL**: https://fhir-open.sandboxcerner.com/dstu2/0b8a0111-e8e6-4c26-a91c-5069cbc6b1ca/AllergyIntolerance?patient=4342012
+**URL**: https://fhir-open.cerner.com/r4/ec2458f2-1e24-41c8-b71b-0e701af7583d/Patient/12743189
 
 **Headers**: None
