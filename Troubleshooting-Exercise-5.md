@@ -4,7 +4,7 @@ What's wrong?
 
 **Method**: GET
 
-**URL**: https://fhir-ehr.sandboxcerner.com/dstu2/0b8a0111-e8e6-4c26-a91c-5069cbc6b1ca/Observation?patient=4342012
+**URL**: https://fhir-ehr-code.cerner.com/r4/ec2458f2-1e24-41c8-b71b-0e701af7583d/Encounter?patient=12724066
 
 **Headers**: 
-* Accept: application/json+fhir
+* Accept: application/fhir+json
